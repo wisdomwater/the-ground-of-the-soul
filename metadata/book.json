@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "the-ground-of-the-soul",
+  "workType": "adaptation",
+  "title": "The Ground of the Soul",
+  "subtitle": "100 Days with Meister Eckhart",
+  "author": "Michael Collins",
+  "sourceAuthors": [
+    "Meister Eckhart"
+  ],
+  "sourceWorks": [
+    {
+      "title": "Meister Eckhart, Volume I",
+      "authors": [
+        "Meister Eckhart"
+      ],
+      "edition": "English translation by C. de B. Evans, 1924, from the collection associated with Franz Pfeiffer.",
+      "provenance": "Source identified in the repository README and preface: https://ia601500.us.archive.org/35/items/in.ernet.dli.2015.31707/2015.31707.Meister-Eckhart--Vol-1_text.pdf. Internet Archive item in.ernet.dli.2015.31707 confirms the title, Evans as translator, and 1924 date. Meister Eckhart is the original author; C. de B. Evans is the English translator and Franz Pfeiffer the historical collector/editor, not the modern adaptation author. The reconstructed first-person teaching voice, opening aphorisms, breath prayers, and hundred-day arrangement are creative additions by Michael Collins, not verbatim Eckhart quotations or historically exact translations."
+    }
+  ],
+  "summary": "One hundred contemplative readings inspired by Meister Eckhart explore the divine ground of the soul, the eternal birth of the Word, detachment, spiritual freedom, and love expressed in ordinary life.",
+  "description": "Michael Collins adapts teachings associated with Meister Eckhart into one hundred daily reflections across ten thematic sections, framed by a preface and epilogue. Each reading keeps an original aphorism, contemporary first-person teaching prose, and an inhale/exhale breath prayer together. Drawing on the 1924 English translation by C. de B. Evans, the book moves through divine birth, the limits of images and knowing, spiritual poverty, transformation, love and justice, prayer, suffering, surrender, and union before returning contemplation to everyday compassion. These creative devotional readings are not verbatim quotations or a critical translation. Their mystical and sometimes paradoxical language is presented as the perspective of the adaptation, without claiming to settle its theological questions. Detachment is distinguished from indifference, and suffering is not treated as good in itself.",
+  "keywords": [
+    "Meister Eckhart",
+    "Christian mysticism",
+    "ground of the soul",
+    "detachment",
+    "divine birth",
+    "breath prayer",
+    "C. de B. Evans"
+  ],
+  "themes": [
+    "divine-presence",
+    "surrender",
+    "freedom",
+    "prayer",
+    "love",
+    "compassion",
+    "ordinary-life",
+    "humility"
+  ],
+  "traditions": [
+    "Christianity",
+    "Christian contemplation",
+    "Christian mysticism"
+  ],
+  "language": "en",
+  "cover": {
+    "front": "artwork/cover.png"
+  },
+  "publication": {
+    "status": "draft",
+    "edition": null,
+    "publishedAt": null,
+    "freeWebEligibleAt": null,
+    "rightsStatus": "unresolved",
+    "metadataReview": "pending"
+  },
+  "links": {
+    "github": "https://github.com/wisdomwater/the-ground-of-the-soul"
+  },
+  "formats": [
+    "pdf",
+    "paperback",
+    "epub",
+    "docx",
+    "md"
+  ]
+}

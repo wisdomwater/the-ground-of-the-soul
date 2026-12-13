@@ -1,0 +1,1433 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "preface": {
+      "contentId": "preface",
+      "summary": "The adapter introduces Eckhart, names the Evans source edition, and explains the reconstructed teaching voice, original aphorisms, and breath prayers as an invitation to contemplation rather than spiritual achievement.",
+      "keywords": [
+        "Preface",
+        "Meister Eckhart",
+        "Christian contemplation"
+      ],
+      "themes": [
+        "divine-presence",
+        "ordinary-life"
+      ],
+      "readingMinutes": 6
+    },
+    "reading-001": {
+      "contentId": "reading-001",
+      "summary": "Silence opens the soul to the divine Word beyond outward hearing.",
+      "keywords": [
+        "Day 1 - The Word in the Silence",
+        "Meister Eckhart",
+        "The Hidden Ground"
+      ],
+      "themes": [
+        "divine-presence",
+        "rest"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-002": {
+      "contentId": "reading-002",
+      "summary": "Freedom loosens the need to possess even what the mind knows.",
+      "keywords": [
+        "Day 2 - Where No Image Enters",
+        "Meister Eckhart",
+        "The Hidden Ground"
+      ],
+      "themes": [
+        "divine-presence",
+        "rest"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-003": {
+      "contentId": "reading-003",
+      "summary": "Receptive stillness welcomes a gift that striving cannot manufacture.",
+      "keywords": [
+        "Day 3 - The Silence We Cannot Manufacture",
+        "Meister Eckhart",
+        "The Hidden Ground"
+      ],
+      "themes": [
+        "divine-presence",
+        "rest"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-004": {
+      "contentId": "reading-004",
+      "summary": "The soul's deepest ground exceeds its active powers.",
+      "keywords": [
+        "Day 4 - The Depth Beneath the Powers",
+        "Meister Eckhart",
+        "The Hidden Ground"
+      ],
+      "themes": [
+        "divine-presence",
+        "rest"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-005": {
+      "contentId": "reading-005",
+      "summary": "An inward dwelling for God becomes fruitful in outward life.",
+      "keywords": [
+        "Day 5 - The Castle of the Soul",
+        "Meister Eckhart",
+        "The Hidden Ground"
+      ],
+      "themes": [
+        "divine-presence",
+        "rest"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-006": {
+      "contentId": "reading-006",
+      "summary": "A remaining inward spark turns the soul toward light.",
+      "keywords": [
+        "Day 6 - The Spark That Remains",
+        "Meister Eckhart",
+        "The Hidden Ground"
+      ],
+      "themes": [
+        "divine-presence",
+        "rest"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-007": {
+      "contentId": "reading-007",
+      "summary": "Understanding seeks God beyond the gifts it receives.",
+      "keywords": [
+        "Day 7 - The Man in the Soul",
+        "Meister Eckhart",
+        "The Hidden Ground"
+      ],
+      "themes": [
+        "divine-presence",
+        "rest"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-008": {
+      "contentId": "reading-008",
+      "summary": "The soul finds rest where it becomes receptive to God's presence.",
+      "keywords": [
+        "Day 8 - The Place of True Rest",
+        "Meister Eckhart",
+        "The Hidden Ground"
+      ],
+      "themes": [
+        "divine-presence",
+        "rest"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-009": {
+      "contentId": "reading-009",
+      "summary": "The deepest divine dwelling lies beyond thought and desire.",
+      "keywords": [
+        "Day 9 - The One Power in the Soul",
+        "Meister Eckhart",
+        "The Hidden Ground"
+      ],
+      "themes": [
+        "divine-presence",
+        "rest"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-010": {
+      "contentId": "reading-010",
+      "summary": "Human dignity is contemplated through the soul's divine likeness.",
+      "keywords": [
+        "Day 10 - The Nobility Within",
+        "Meister Eckhart",
+        "The Hidden Ground"
+      ],
+      "themes": [
+        "divine-presence",
+        "rest"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-011": {
+      "contentId": "reading-011",
+      "summary": "The divine birth becomes personally meaningful when received within the soul.",
+      "keywords": [
+        "Day 11 - What Good Is a Birth Not Born in Me?",
+        "Meister Eckhart",
+        "The Eternal Birth"
+      ],
+      "themes": [
+        "grace",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-012": {
+      "contentId": "reading-012",
+      "summary": "Eternal divine life is distinguished from the passing of time.",
+      "keywords": [
+        "Day 12 - The Birth That Never Ceases",
+        "Meister Eckhart",
+        "The Eternal Birth"
+      ],
+      "themes": [
+        "grace",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-013": {
+      "contentId": "reading-013",
+      "summary": "The eternal Word is contemplated as the source of created life.",
+      "keywords": [
+        "Day 13 - The Word at the Beginning",
+        "Meister Eckhart",
+        "The Eternal Birth"
+      ],
+      "themes": [
+        "grace",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-014": {
+      "contentId": "reading-014",
+      "summary": "The inner temple is cleared of bargaining for spiritual reward.",
+      "keywords": [
+        "Day 14 - The Temple Made Ready",
+        "Meister Eckhart",
+        "The Eternal Birth"
+      ],
+      "themes": [
+        "grace",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-015": {
+      "contentId": "reading-015",
+      "summary": "Divine childhood invites participation in life rather than a name alone.",
+      "keywords": [
+        "Day 15 - Children of God",
+        "Meister Eckhart",
+        "The Eternal Birth"
+      ],
+      "themes": [
+        "grace",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-016": {
+      "contentId": "reading-016",
+      "summary": "The virgin soul pictures an openness that can bear spiritual fruit.",
+      "keywords": [
+        "Day 16 - The Virgin Soul",
+        "Meister Eckhart",
+        "The Eternal Birth"
+      ],
+      "themes": [
+        "grace",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-017": {
+      "contentId": "reading-017",
+      "summary": "Releasing ownership of inner work makes room for the Word.",
+      "keywords": [
+        "Day 17 - When the Word Is Conceived",
+        "Meister Eckhart",
+        "The Eternal Birth"
+      ],
+      "themes": [
+        "grace",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-018": {
+      "contentId": "reading-018",
+      "summary": "The Father's Word communicates divine life rather than information alone.",
+      "keywords": [
+        "Day 18 - The Word God Speaks",
+        "Meister Eckhart",
+        "The Eternal Birth"
+      ],
+      "themes": [
+        "grace",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-019": {
+      "contentId": "reading-019",
+      "summary": "Receiving the Word awakens understanding and love within the soul.",
+      "keywords": [
+        "Day 19 - The Word the Soul Speaks",
+        "Meister Eckhart",
+        "The Eternal Birth"
+      ],
+      "themes": [
+        "grace",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-020": {
+      "contentId": "reading-020",
+      "summary": "Divine birth begins an ongoing transformation rather than a completed achievement.",
+      "keywords": [
+        "Day 20 - The Life of a New Beginning",
+        "Meister Eckhart",
+        "The Eternal Birth"
+      ],
+      "themes": [
+        "grace",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-021": {
+      "contentId": "reading-021",
+      "summary": "Knowing God involves recognizing the limits of human concepts.",
+      "keywords": [
+        "Day 21 - The Divine Being",
+        "Meister Eckhart",
+        "God Beyond Our Images"
+      ],
+      "themes": [
+        "humility",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-022": {
+      "contentId": "reading-022",
+      "summary": "Names can point toward God without containing divine fullness.",
+      "keywords": [
+        "Day 22 - Before Names and Forms",
+        "Meister Eckhart",
+        "God Beyond Our Images"
+      ],
+      "themes": [
+        "humility",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-023": {
+      "contentId": "reading-023",
+      "summary": "The divine image draws the soul toward the source it reflects.",
+      "keywords": [
+        "Day 23 - The Image and Its Object",
+        "Meister Eckhart",
+        "God Beyond Our Images"
+      ],
+      "themes": [
+        "humility",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-024": {
+      "contentId": "reading-024",
+      "summary": "Spiritual seeing depends on receptive freedom rather than possession of knowledge.",
+      "keywords": [
+        "Day 24 - Seeing and Knowing",
+        "Meister Eckhart",
+        "God Beyond Our Images"
+      ],
+      "themes": [
+        "humility",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-025": {
+      "contentId": "reading-025",
+      "summary": "Divine illumination is received rather than produced by the soul.",
+      "keywords": [
+        "Day 25 - The Light That Is Not Ours",
+        "Meister Eckhart",
+        "God Beyond Our Images"
+      ],
+      "themes": [
+        "humility",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-026": {
+      "contentId": "reading-026",
+      "summary": "Gathering scattered attention invites a simpler inward orientation.",
+      "keywords": [
+        "Day 26 - The Speculative Intellect",
+        "Meister Eckhart",
+        "God Beyond Our Images"
+      ],
+      "themes": [
+        "humility",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-027": {
+      "contentId": "reading-027",
+      "summary": "Simplicity offers an approach to an undivided divine understanding.",
+      "keywords": [
+        "Day 27 - Divine Understanding",
+        "Meister Eckhart",
+        "God Beyond Our Images"
+      ],
+      "themes": [
+        "humility",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-028": {
+      "contentId": "reading-028",
+      "summary": "Understanding presses beyond names without claiming to contain its source.",
+      "keywords": [
+        "Day 28 - The Limits of Our Knowing",
+        "Meister Eckhart",
+        "God Beyond Our Images"
+      ],
+      "themes": [
+        "humility",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-029": {
+      "contentId": "reading-029",
+      "summary": "Creation is contemplated as proceeding from and returning to God.",
+      "keywords": [
+        "Day 29 - The Hidden Source",
+        "Meister Eckhart",
+        "God Beyond Our Images"
+      ],
+      "themes": [
+        "humility",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-030": {
+      "contentId": "reading-030",
+      "summary": "Releasing habitual divisions opens a reflection on divine unity.",
+      "keywords": [
+        "Day 30 - The One Beyond Multiplicity",
+        "Meister Eckhart",
+        "God Beyond Our Images"
+      ],
+      "themes": [
+        "humility",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-031": {
+      "contentId": "reading-031",
+      "summary": "Detachment loosens captivity to things without requiring indifference to them.",
+      "keywords": [
+        "Day 31 - What Detachment Means",
+        "Meister Eckhart",
+        "Detachment and Spiritual Poverty"
+      ],
+      "themes": [
+        "freedom",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-032": {
+      "contentId": "reading-032",
+      "summary": "Freedom grows through relinquishing the inward claim of possession.",
+      "keywords": [
+        "Day 32 - The Four Steps of Detachment",
+        "Meister Eckhart",
+        "Detachment and Spiritual Poverty"
+      ],
+      "themes": [
+        "freedom",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-033": {
+      "contentId": "reading-033",
+      "summary": "Spiritual poverty releases even the desire to possess God.",
+      "keywords": [
+        "Day 33 - Blessed Are the Poor in Spirit",
+        "Meister Eckhart",
+        "Detachment and Spiritual Poverty"
+      ],
+      "themes": [
+        "freedom",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-034": {
+      "contentId": "reading-034",
+      "summary": "Goodness becomes a gift rather than a claim to personal superiority.",
+      "keywords": [
+        "Day 34 - Letting Go of What We Claim",
+        "Meister Eckhart",
+        "Detachment and Spiritual Poverty"
+      ],
+      "themes": [
+        "freedom",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-035": {
+      "contentId": "reading-035",
+      "summary": "Releasing the need to prove oneself opens a freer reception of life.",
+      "keywords": [
+        "Day 35 - Nothing to Own, Nothing to Prove",
+        "Meister Eckhart",
+        "Detachment and Spiritual Poverty"
+      ],
+      "themes": [
+        "freedom",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-036": {
+      "contentId": "reading-036",
+      "summary": "Love ceases to bargain when the inward temple is emptied of self-interest.",
+      "keywords": [
+        "Day 36 - The Empty Temple",
+        "Meister Eckhart",
+        "Detachment and Spiritual Poverty"
+      ],
+      "themes": [
+        "freedom",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-037": {
+      "contentId": "reading-037",
+      "summary": "Letting go of self-possession is distinguished from destroying one's nature.",
+      "keywords": [
+        "Day 37 - The Self That Must Be Released",
+        "Meister Eckhart",
+        "Detachment and Spiritual Poverty"
+      ],
+      "themes": [
+        "freedom",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-038": {
+      "contentId": "reading-038",
+      "summary": "Longing for God can remain ardent without becoming grasping.",
+      "keywords": [
+        "Day 38 - Seeking Without Grasping",
+        "Meister Eckhart",
+        "Detachment and Spiritual Poverty"
+      ],
+      "themes": [
+        "freedom",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-039": {
+      "contentId": "reading-039",
+      "summary": "Even religious practices can obstruct when treated as ultimate possessions.",
+      "keywords": [
+        "Day 39 - Hindrances on the Way",
+        "Meister Eckhart",
+        "Detachment and Spiritual Poverty"
+      ],
+      "themes": [
+        "freedom",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-040": {
+      "contentId": "reading-040",
+      "summary": "Spiritual freedom releases the impulse to possess freedom itself.",
+      "keywords": [
+        "Day 40 - Freedom from Spiritual Possession",
+        "Meister Eckhart",
+        "Detachment and Spiritual Poverty"
+      ],
+      "themes": [
+        "freedom",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-041": {
+      "contentId": "reading-041",
+      "summary": "The soul's powers are considered through truth, contemplation, and love.",
+      "keywords": [
+        "Day 41 - The Three Powers of the Soul",
+        "Meister Eckhart",
+        "The Soul's Power and Transformation"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-042": {
+      "contentId": "reading-042",
+      "summary": "Spiritual nobility lies in receptivity rather than accumulated possessions.",
+      "keywords": [
+        "Day 42 - The Soul and Its Rank",
+        "Meister Eckhart",
+        "The Soul's Power and Transformation"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-043": {
+      "contentId": "reading-043",
+      "summary": "The divine likeness is received and deepened rather than invented.",
+      "keywords": [
+        "Day 43 - An Image Worth Becoming",
+        "Meister Eckhart",
+        "The Soul's Power and Transformation"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-044": {
+      "contentId": "reading-044",
+      "summary": "Renewal transforms the soul's powers through divine love.",
+      "keywords": [
+        "Day 44 - The Renewal of the Mind",
+        "Meister Eckhart",
+        "The Soul's Power and Transformation"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-045": {
+      "contentId": "reading-045",
+      "summary": "Christ's call to rise pictures the awakening of inward life.",
+      "keywords": [
+        "Day 45 - Young Man, Arise",
+        "Meister Eckhart",
+        "The Soul's Power and Transformation"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-046": {
+      "contentId": "reading-046",
+      "summary": "Rising with Christ turns attention beyond passing appearances.",
+      "keywords": [
+        "Day 46 - Raised from the Ground",
+        "Meister Eckhart",
+        "The Soul's Power and Transformation"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-047": {
+      "contentId": "reading-047",
+      "summary": "Wholeness receives a fullness beyond the soul's isolated efforts.",
+      "keywords": [
+        "Day 47 - A Soul Made Whole",
+        "Meister Eckhart",
+        "The Soul's Power and Transformation"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-048": {
+      "contentId": "reading-048",
+      "summary": "Releasing an imagined God makes room for a reality beyond images.",
+      "keywords": [
+        "Day 48 - Riddance and Release",
+        "Meister Eckhart",
+        "The Soul's Power and Transformation"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-049": {
+      "contentId": "reading-049",
+      "summary": "A small act offered in love can participate in the eternal now.",
+      "keywords": [
+        "Day 49 - Crossing Over",
+        "Meister Eckhart",
+        "The Soul's Power and Transformation"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-050": {
+      "contentId": "reading-050",
+      "summary": "Christ's humanity and divinity connect ethical transformation with divine participation.",
+      "keywords": [
+        "Day 50 - The Soul's Twofold Way",
+        "Meister Eckhart",
+        "The Soul's Power and Transformation"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-051": {
+      "contentId": "reading-051",
+      "summary": "Love is contemplated as the divine life sustaining creation.",
+      "keywords": [
+        "Day 51 - God Is Love",
+        "Meister Eckhart",
+        "Love, Justice, and the Life of Christ"
+      ],
+      "themes": [
+        "love",
+        "compassion"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-052": {
+      "contentId": "reading-052",
+      "summary": "Understanding and love approach divine reality through distinct inward movements.",
+      "keywords": [
+        "Day 52 - Knowledge and Love",
+        "Meister Eckhart",
+        "Love, Justice, and the Life of Christ"
+      ],
+      "themes": [
+        "love",
+        "compassion"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-053": {
+      "contentId": "reading-053",
+      "summary": "Humility opens the soul toward the source to which it is drawn.",
+      "keywords": [
+        "Day 53 - Like Loves Like",
+        "Meister Eckhart",
+        "Love, Justice, and the Life of Christ"
+      ],
+      "themes": [
+        "love",
+        "compassion"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-054": {
+      "contentId": "reading-054",
+      "summary": "Divine generosity invites love that reaches beyond personal preference.",
+      "keywords": [
+        "Day 54 - The New Commandment",
+        "Meister Eckhart",
+        "Love, Justice, and the Life of Christ"
+      ],
+      "themes": [
+        "love",
+        "compassion"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-055": {
+      "contentId": "reading-055",
+      "summary": "Justice seeks goodness without treating reward as its purpose.",
+      "keywords": [
+        "Day 55 - The Just Live in Eternity",
+        "Meister Eckhart",
+        "Love, Justice, and the Life of Christ"
+      ],
+      "themes": [
+        "love",
+        "compassion"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-056": {
+      "contentId": "reading-056",
+      "summary": "Freedom from self-interest helps give others their rightful place.",
+      "keywords": [
+        "Day 56 - Giving Each Their Due",
+        "Meister Eckhart",
+        "Love, Justice, and the Life of Christ"
+      ],
+      "themes": [
+        "love",
+        "compassion"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-057": {
+      "contentId": "reading-057",
+      "summary": "The divine gift is contemplated as God's own life shared in love.",
+      "keywords": [
+        "Day 57 - The God Who Gives Himself",
+        "Meister Eckhart",
+        "Love, Justice, and the Life of Christ"
+      ],
+      "themes": [
+        "love",
+        "compassion"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-058": {
+      "contentId": "reading-058",
+      "summary": "Christ reveals a life in which the soul is invited to participate.",
+      "keywords": [
+        "Day 58 - The Face of Christ",
+        "Meister Eckhart",
+        "Love, Justice, and the Life of Christ"
+      ],
+      "themes": [
+        "love",
+        "compassion"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-059": {
+      "contentId": "reading-059",
+      "summary": "Christ is contemplated as the center of the soul's return to God.",
+      "keywords": [
+        "Day 59 - Christ at the Center",
+        "Meister Eckhart",
+        "Love, Justice, and the Life of Christ"
+      ],
+      "themes": [
+        "love",
+        "compassion"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-060": {
+      "contentId": "reading-060",
+      "summary": "Received goodness becomes fruitful through blessing the world.",
+      "keywords": [
+        "Day 60 - Becoming a Blessing",
+        "Meister Eckhart",
+        "Love, Justice, and the Life of Christ"
+      ],
+      "themes": [
+        "love",
+        "compassion"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-061": {
+      "contentId": "reading-061",
+      "summary": "Prayer can seek divine communion beyond requests for particular gifts.",
+      "keywords": [
+        "Day 61 - Prayer Beyond Asking",
+        "Meister Eckhart",
+        "Prayer, Receptivity, and Inner Practice"
+      ],
+      "themes": [
+        "prayer",
+        "attention"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-062": {
+      "contentId": "reading-062",
+      "summary": "Spiritual hunger seeks a fullness beyond temporary satisfactions.",
+      "keywords": [
+        "Day 62 - The Hunger for Righteousness",
+        "Meister Eckhart",
+        "Prayer, Receptivity, and Inner Practice"
+      ],
+      "themes": [
+        "prayer",
+        "attention"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-063": {
+      "contentId": "reading-063",
+      "summary": "Contemplation is rooted in Christlike humility and love.",
+      "keywords": [
+        "Day 63 - The Foundation of Contemplation",
+        "Meister Eckhart",
+        "Prayer, Receptivity, and Inner Practice"
+      ],
+      "themes": [
+        "prayer",
+        "attention"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-064": {
+      "contentId": "reading-064",
+      "summary": "Receptivity prepares for illumination without commanding its arrival.",
+      "keywords": [
+        "Day 64 - The Angel's Message",
+        "Meister Eckhart",
+        "Prayer, Receptivity, and Inner Practice"
+      ],
+      "themes": [
+        "prayer",
+        "attention"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-065": {
+      "contentId": "reading-065",
+      "summary": "Mary's reception of the Word pictures the soul's openness to divine birth.",
+      "keywords": [
+        "Day 65 - Mary and the Divine Word",
+        "Meister Eckhart",
+        "Prayer, Receptivity, and Inner Practice"
+      ],
+      "themes": [
+        "prayer",
+        "attention"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-066": {
+      "contentId": "reading-066",
+      "summary": "Small acts of goodness participate in the joy of divine love.",
+      "keywords": [
+        "Day 66 - The Feast of Joy",
+        "Meister Eckhart",
+        "Prayer, Receptivity, and Inner Practice"
+      ],
+      "themes": [
+        "prayer",
+        "attention"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-067": {
+      "contentId": "reading-067",
+      "summary": "Gathered stillness prepares the soul to listen at wisdom's threshold.",
+      "keywords": [
+        "Day 67 - Standing at the Gate",
+        "Meister Eckhart",
+        "Prayer, Receptivity, and Inner Practice"
+      ],
+      "themes": [
+        "prayer",
+        "attention"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-068": {
+      "contentId": "reading-068",
+      "summary": "Listening to the Word calls for giving it expression in life.",
+      "keywords": [
+        "Day 68 - Listening for What Is Spoken",
+        "Meister Eckhart",
+        "Prayer, Receptivity, and Inner Practice"
+      ],
+      "themes": [
+        "prayer",
+        "attention"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-069": {
+      "contentId": "reading-069",
+      "summary": "The fruits of love help reveal the character of an inward spiritual ground.",
+      "keywords": [
+        "Day 69 - The Signs of the True Ground",
+        "Meister Eckhart",
+        "Prayer, Receptivity, and Inner Practice"
+      ],
+      "themes": [
+        "prayer",
+        "attention"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-070": {
+      "contentId": "reading-070",
+      "summary": "Contemplative stillness becomes a source of practical compassion.",
+      "keywords": [
+        "Day 70 - The Stillness That Bears Fruit",
+        "Meister Eckhart",
+        "Prayer, Receptivity, and Inner Practice"
+      ],
+      "themes": [
+        "prayer",
+        "attention"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-071": {
+      "contentId": "reading-071",
+      "summary": "Consolation seeks goodness that can remain present amid suffering.",
+      "keywords": [
+        "Day 71 - The God of All Comfort",
+        "Meister Eckhart",
+        "Suffering, Surrender, and Consolation"
+      ],
+      "themes": [
+        "suffering",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-072": {
+      "contentId": "reading-072",
+      "summary": "Loss invites a shift from fearful clinging toward loving reception.",
+      "keywords": [
+        "Day 72 - The Sorrow of What We Lose",
+        "Meister Eckhart",
+        "Suffering, Surrender, and Consolation"
+      ],
+      "themes": [
+        "suffering",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-073": {
+      "contentId": "reading-073",
+      "summary": "Goodness can remain a foundation even when circumstances bring sorrow.",
+      "keywords": [
+        "Day 73 - The Goodness That Cannot Be Taken",
+        "Meister Eckhart",
+        "Suffering, Surrender, and Consolation"
+      ],
+      "themes": [
+        "suffering",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-074": {
+      "contentId": "reading-074",
+      "summary": "Cherishing passing creatures need not make them the source of ultimate peace.",
+      "keywords": [
+        "Day 74 - Loving What Cannot Remain",
+        "Meister Eckhart",
+        "Suffering, Surrender, and Consolation"
+      ],
+      "themes": [
+        "suffering",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-075": {
+      "contentId": "reading-075",
+      "summary": "Divine consolation is contemplated as reaching the whole person.",
+      "keywords": [
+        "Day 75 - The Comfort That Is Whole",
+        "Meister Eckhart",
+        "Suffering, Surrender, and Consolation"
+      ],
+      "themes": [
+        "suffering",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-076": {
+      "contentId": "reading-076",
+      "summary": "Mercy meets brokenness while drawing the soul toward fuller life.",
+      "keywords": [
+        "Day 76 - Mercy in the Midst of Need",
+        "Meister Eckhart",
+        "Suffering, Surrender, and Consolation"
+      ],
+      "themes": [
+        "suffering",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-077": {
+      "contentId": "reading-077",
+      "summary": "Love may be found within suffering without calling pain itself good.",
+      "keywords": [
+        "Day 77 - The Nobility of Suffering",
+        "Meister Eckhart",
+        "Suffering, Surrender, and Consolation"
+      ],
+      "themes": [
+        "suffering",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-078": {
+      "contentId": "reading-078",
+      "summary": "Sorrow need not close the heart to goodness or other people.",
+      "keywords": [
+        "Day 78 - Suffering Without Bitterness",
+        "Meister Eckhart",
+        "Suffering, Surrender, and Consolation"
+      ],
+      "themes": [
+        "suffering",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-079": {
+      "contentId": "reading-079",
+      "summary": "Acceptance loosens the demand that life follow one's preferred course.",
+      "keywords": [
+        "Day 79 - Accepting What Comes",
+        "Meister Eckhart",
+        "Suffering, Surrender, and Consolation"
+      ],
+      "themes": [
+        "suffering",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-080": {
+      "contentId": "reading-080",
+      "summary": "Receiving comfort can prepare a person to become a comfort to another.",
+      "keywords": [
+        "Day 80 - The Consolation We Become",
+        "Meister Eckhart",
+        "Suffering, Surrender, and Consolation"
+      ],
+      "themes": [
+        "suffering",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-081": {
+      "contentId": "reading-081",
+      "summary": "Creation is pictured as flowing from an undiminished divine source.",
+      "keywords": [
+        "Day 81 - From the One, All Things Flow",
+        "Meister Eckhart",
+        "Emanation, Return, and Union"
+      ],
+      "themes": [
+        "divine-presence",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-082": {
+      "contentId": "reading-082",
+      "summary": "Changing forms are contemplated within an underlying divine wisdom.",
+      "keywords": [
+        "Day 82 - The Eternal Pattern of Creation",
+        "Meister Eckhart",
+        "Emanation, Return, and Union"
+      ],
+      "themes": [
+        "divine-presence",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-083": {
+      "contentId": "reading-083",
+      "summary": "The image of circle and center points from restless seeking toward inward rest.",
+      "keywords": [
+        "Day 83 - The Circle and Its Center",
+        "Meister Eckhart",
+        "Emanation, Return, and Union"
+      ],
+      "themes": [
+        "divine-presence",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-084": {
+      "contentId": "reading-084",
+      "summary": "Return to God is pictured as awakening rather than distant travel.",
+      "keywords": [
+        "Day 84 - The Return to the Source",
+        "Meister Eckhart",
+        "Emanation, Return, and Union"
+      ],
+      "themes": [
+        "divine-presence",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-085": {
+      "contentId": "reading-085",
+      "summary": "Breakthrough invites release of familiar concepts without reducing mystery to a formula.",
+      "keywords": [
+        "Day 85 - The Breakthrough into God",
+        "Meister Eckhart",
+        "Emanation, Return, and Union"
+      ],
+      "themes": [
+        "divine-presence",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-086": {
+      "contentId": "reading-086",
+      "summary": "Divine union is received as grace rather than secured as an achievement.",
+      "keywords": [
+        "Day 86 - The Union That Cannot Be Broken",
+        "Meister Eckhart",
+        "Emanation, Return, and Union"
+      ],
+      "themes": [
+        "divine-presence",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-087": {
+      "contentId": "reading-087",
+      "summary": "Love deepens through participation in a source beyond personal possession.",
+      "keywords": [
+        "Day 87 - Loving with God's Own Love",
+        "Meister Eckhart",
+        "Emanation, Return, and Union"
+      ],
+      "themes": [
+        "divine-presence",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-088": {
+      "contentId": "reading-088",
+      "summary": "Divine unity is contemplated through joy shared with creation.",
+      "keywords": [
+        "Day 88 - The Joy of Divine Unity",
+        "Meister Eckhart",
+        "Emanation, Return, and Union"
+      ],
+      "themes": [
+        "divine-presence",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-089": {
+      "contentId": "reading-089",
+      "summary": "Releasing separate self-claims opens a different understanding of personal identity.",
+      "keywords": [
+        "Day 89 - Lost in God, Found in God",
+        "Meister Eckhart",
+        "Emanation, Return, and Union"
+      ],
+      "themes": [
+        "divine-presence",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-090": {
+      "contentId": "reading-090",
+      "summary": "The many forms of life are contemplated in their return to one source.",
+      "keywords": [
+        "Day 90 - All Things Returning to One",
+        "Meister Eckhart",
+        "Emanation, Return, and Union"
+      ],
+      "themes": [
+        "divine-presence",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-091": {
+      "contentId": "reading-091",
+      "summary": "The divine ground is sought within ordinary life rather than escape from it.",
+      "keywords": [
+        "Day 91 - God in the Ordinary",
+        "Meister Eckhart",
+        "Living from the Ground"
+      ],
+      "themes": [
+        "ordinary-life",
+        "compassion"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-092": {
+      "contentId": "reading-092",
+      "summary": "Goodness can act freely without calculating recognition or reward.",
+      "keywords": [
+        "Day 92 - The Freedom of Acting Without Why",
+        "Meister Eckhart",
+        "Living from the Ground"
+      ],
+      "themes": [
+        "ordinary-life",
+        "compassion"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-093": {
+      "contentId": "reading-093",
+      "summary": "Contemplation becomes fruitful by responding to the needs of others.",
+      "keywords": [
+        "Day 93 - When Contemplation Becomes Compassion",
+        "Meister Eckhart",
+        "Living from the Ground"
+      ],
+      "themes": [
+        "ordinary-life",
+        "compassion"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-094": {
+      "contentId": "reading-094",
+      "summary": "Faithful action can begin without certainty about the entire journey.",
+      "keywords": [
+        "Day 94 - The Courage to Do the Next Thing",
+        "Meister Eckhart",
+        "Living from the Ground"
+      ],
+      "themes": [
+        "ordinary-life",
+        "compassion"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-095": {
+      "contentId": "reading-095",
+      "summary": "Peace seeks an inward rootedness amid changing circumstances.",
+      "keywords": [
+        "Day 95 - The Stillness That Remains",
+        "Meister Eckhart",
+        "Living from the Ground"
+      ],
+      "themes": [
+        "ordinary-life",
+        "compassion"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-096": {
+      "contentId": "reading-096",
+      "summary": "Humility makes room for fullness by releasing self-importance.",
+      "keywords": [
+        "Day 96 - The Humility That Makes Room for God",
+        "Meister Eckhart",
+        "Living from the Ground"
+      ],
+      "themes": [
+        "ordinary-life",
+        "compassion"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-097": {
+      "contentId": "reading-097",
+      "summary": "Present attention opens a reflection on the eternal now.",
+      "keywords": [
+        "Day 97 - Living in the Eternal Now",
+        "Meister Eckhart",
+        "Living from the Ground"
+      ],
+      "themes": [
+        "ordinary-life",
+        "compassion"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-098": {
+      "contentId": "reading-098",
+      "summary": "Seeing creatures in God invites goodwill beyond familiar preferences.",
+      "keywords": [
+        "Day 98 - Loving All in the One",
+        "Meister Eckhart",
+        "Living from the Ground"
+      ],
+      "themes": [
+        "ordinary-life",
+        "compassion"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-099": {
+      "contentId": "reading-099",
+      "summary": "Divine birth is expressed through a life whose actions bear loving fruit.",
+      "keywords": [
+        "Day 99 - The Divine Life Bearing Fruit",
+        "Meister Eckhart",
+        "Living from the Ground"
+      ],
+      "themes": [
+        "ordinary-life",
+        "compassion"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-100": {
+      "contentId": "reading-100",
+      "summary": "The journey returns to the ground that has sustained life from its beginning.",
+      "keywords": [
+        "Day 100 - The Ground from Which All Life Flows",
+        "Meister Eckhart",
+        "Living from the Ground"
+      ],
+      "themes": [
+        "ordinary-life",
+        "compassion"
+      ],
+      "readingMinutes": 2
+    },
+    "epilogue": {
+      "contentId": "epilogue",
+      "summary": "The closing reflection returns contemplation to ordinary responsibilities, present attention, humility, and compassionate action, releasing the demand to become an accomplished mystic.",
+      "keywords": [
+        "Epilogue",
+        "Meister Eckhart",
+        "Christian contemplation"
+      ],
+      "themes": [
+        "divine-presence",
+        "ordinary-life"
+      ],
+      "readingMinutes": 7
+    }
+  }
+}

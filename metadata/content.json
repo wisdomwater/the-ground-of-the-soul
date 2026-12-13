@@ -1,0 +1,1920 @@
+{
+  "schemaVersion": 1,
+  "content": [
+    {
+      "id": "copyright-print",
+      "path": "copyright.md",
+      "type": "copyright",
+      "title": "Copyright (print)",
+      "includeIn": [
+        "pdf",
+        "paperback"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "copyright-digital",
+      "path": "copyright-epub.md",
+      "type": "copyright",
+      "title": "Copyright (digital)",
+      "includeIn": [
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "preface",
+      "path": "preface.md",
+      "type": "preface",
+      "title": "Preface",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": false
+    },
+    {
+      "id": "section-01",
+      "path": "chapters/000.md",
+      "type": "chapter",
+      "title": "The Hidden Ground",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "reading-001",
+      "path": "chapters/001.md",
+      "type": "devotional",
+      "title": "Day 1 - The Word in the Silence",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Hidden Ground",
+      "day": 1
+    },
+    {
+      "id": "reading-002",
+      "path": "chapters/002.md",
+      "type": "devotional",
+      "title": "Day 2 - Where No Image Enters",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Hidden Ground",
+      "day": 2
+    },
+    {
+      "id": "reading-003",
+      "path": "chapters/003.md",
+      "type": "devotional",
+      "title": "Day 3 - The Silence We Cannot Manufacture",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Hidden Ground",
+      "day": 3
+    },
+    {
+      "id": "reading-004",
+      "path": "chapters/004.md",
+      "type": "devotional",
+      "title": "Day 4 - The Depth Beneath the Powers",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Hidden Ground",
+      "day": 4
+    },
+    {
+      "id": "reading-005",
+      "path": "chapters/005.md",
+      "type": "devotional",
+      "title": "Day 5 - The Castle of the Soul",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Hidden Ground",
+      "day": 5
+    },
+    {
+      "id": "reading-006",
+      "path": "chapters/006.md",
+      "type": "devotional",
+      "title": "Day 6 - The Spark That Remains",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Hidden Ground",
+      "day": 6
+    },
+    {
+      "id": "reading-007",
+      "path": "chapters/007.md",
+      "type": "devotional",
+      "title": "Day 7 - The Man in the Soul",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Hidden Ground",
+      "day": 7
+    },
+    {
+      "id": "reading-008",
+      "path": "chapters/008.md",
+      "type": "devotional",
+      "title": "Day 8 - The Place of True Rest",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Hidden Ground",
+      "day": 8
+    },
+    {
+      "id": "reading-009",
+      "path": "chapters/009.md",
+      "type": "devotional",
+      "title": "Day 9 - The One Power in the Soul",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Hidden Ground",
+      "day": 9
+    },
+    {
+      "id": "reading-010",
+      "path": "chapters/010.md",
+      "type": "devotional",
+      "title": "Day 10 - The Nobility Within",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Hidden Ground",
+      "day": 10
+    },
+    {
+      "id": "section-02",
+      "path": "chapters/010a.md",
+      "type": "chapter",
+      "title": "The Eternal Birth",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "reading-011",
+      "path": "chapters/011.md",
+      "type": "devotional",
+      "title": "Day 11 - What Good Is a Birth Not Born in Me?",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Eternal Birth",
+      "day": 11
+    },
+    {
+      "id": "reading-012",
+      "path": "chapters/012.md",
+      "type": "devotional",
+      "title": "Day 12 - The Birth That Never Ceases",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Eternal Birth",
+      "day": 12
+    },
+    {
+      "id": "reading-013",
+      "path": "chapters/013.md",
+      "type": "devotional",
+      "title": "Day 13 - The Word at the Beginning",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Eternal Birth",
+      "day": 13
+    },
+    {
+      "id": "reading-014",
+      "path": "chapters/014.md",
+      "type": "devotional",
+      "title": "Day 14 - The Temple Made Ready",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Eternal Birth",
+      "day": 14
+    },
+    {
+      "id": "reading-015",
+      "path": "chapters/015.md",
+      "type": "devotional",
+      "title": "Day 15 - Children of God",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Eternal Birth",
+      "day": 15
+    },
+    {
+      "id": "reading-016",
+      "path": "chapters/016.md",
+      "type": "devotional",
+      "title": "Day 16 - The Virgin Soul",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Eternal Birth",
+      "day": 16
+    },
+    {
+      "id": "reading-017",
+      "path": "chapters/017.md",
+      "type": "devotional",
+      "title": "Day 17 - When the Word Is Conceived",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Eternal Birth",
+      "day": 17
+    },
+    {
+      "id": "reading-018",
+      "path": "chapters/018.md",
+      "type": "devotional",
+      "title": "Day 18 - The Word God Speaks",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Eternal Birth",
+      "day": 18
+    },
+    {
+      "id": "reading-019",
+      "path": "chapters/019.md",
+      "type": "devotional",
+      "title": "Day 19 - The Word the Soul Speaks",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Eternal Birth",
+      "day": 19
+    },
+    {
+      "id": "reading-020",
+      "path": "chapters/020.md",
+      "type": "devotional",
+      "title": "Day 20 - The Life of a New Beginning",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Eternal Birth",
+      "day": 20
+    },
+    {
+      "id": "section-03",
+      "path": "chapters/020a.md",
+      "type": "chapter",
+      "title": "God Beyond Our Images",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "reading-021",
+      "path": "chapters/021.md",
+      "type": "devotional",
+      "title": "Day 21 - The Divine Being",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "God Beyond Our Images",
+      "day": 21
+    },
+    {
+      "id": "reading-022",
+      "path": "chapters/022.md",
+      "type": "devotional",
+      "title": "Day 22 - Before Names and Forms",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "God Beyond Our Images",
+      "day": 22
+    },
+    {
+      "id": "reading-023",
+      "path": "chapters/023.md",
+      "type": "devotional",
+      "title": "Day 23 - The Image and Its Object",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "God Beyond Our Images",
+      "day": 23
+    },
+    {
+      "id": "reading-024",
+      "path": "chapters/024.md",
+      "type": "devotional",
+      "title": "Day 24 - Seeing and Knowing",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "God Beyond Our Images",
+      "day": 24
+    },
+    {
+      "id": "reading-025",
+      "path": "chapters/025.md",
+      "type": "devotional",
+      "title": "Day 25 - The Light That Is Not Ours",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "God Beyond Our Images",
+      "day": 25
+    },
+    {
+      "id": "reading-026",
+      "path": "chapters/026.md",
+      "type": "devotional",
+      "title": "Day 26 - The Speculative Intellect",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "God Beyond Our Images",
+      "day": 26
+    },
+    {
+      "id": "reading-027",
+      "path": "chapters/027.md",
+      "type": "devotional",
+      "title": "Day 27 - Divine Understanding",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "God Beyond Our Images",
+      "day": 27
+    },
+    {
+      "id": "reading-028",
+      "path": "chapters/028.md",
+      "type": "devotional",
+      "title": "Day 28 - The Limits of Our Knowing",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "God Beyond Our Images",
+      "day": 28
+    },
+    {
+      "id": "reading-029",
+      "path": "chapters/029.md",
+      "type": "devotional",
+      "title": "Day 29 - The Hidden Source",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "God Beyond Our Images",
+      "day": 29
+    },
+    {
+      "id": "reading-030",
+      "path": "chapters/030.md",
+      "type": "devotional",
+      "title": "Day 30 - The One Beyond Multiplicity",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "God Beyond Our Images",
+      "day": 30
+    },
+    {
+      "id": "section-04",
+      "path": "chapters/030a.md",
+      "type": "chapter",
+      "title": "Detachment and Spiritual Poverty",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "reading-031",
+      "path": "chapters/031.md",
+      "type": "devotional",
+      "title": "Day 31 - What Detachment Means",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Detachment and Spiritual Poverty",
+      "day": 31
+    },
+    {
+      "id": "reading-032",
+      "path": "chapters/032.md",
+      "type": "devotional",
+      "title": "Day 32 - The Four Steps of Detachment",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Detachment and Spiritual Poverty",
+      "day": 32
+    },
+    {
+      "id": "reading-033",
+      "path": "chapters/033.md",
+      "type": "devotional",
+      "title": "Day 33 - Blessed Are the Poor in Spirit",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Detachment and Spiritual Poverty",
+      "day": 33
+    },
+    {
+      "id": "reading-034",
+      "path": "chapters/034.md",
+      "type": "devotional",
+      "title": "Day 34 - Letting Go of What We Claim",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Detachment and Spiritual Poverty",
+      "day": 34
+    },
+    {
+      "id": "reading-035",
+      "path": "chapters/035.md",
+      "type": "devotional",
+      "title": "Day 35 - Nothing to Own, Nothing to Prove",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Detachment and Spiritual Poverty",
+      "day": 35
+    },
+    {
+      "id": "reading-036",
+      "path": "chapters/036.md",
+      "type": "devotional",
+      "title": "Day 36 - The Empty Temple",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Detachment and Spiritual Poverty",
+      "day": 36
+    },
+    {
+      "id": "reading-037",
+      "path": "chapters/037.md",
+      "type": "devotional",
+      "title": "Day 37 - The Self That Must Be Released",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Detachment and Spiritual Poverty",
+      "day": 37
+    },
+    {
+      "id": "reading-038",
+      "path": "chapters/038.md",
+      "type": "devotional",
+      "title": "Day 38 - Seeking Without Grasping",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Detachment and Spiritual Poverty",
+      "day": 38
+    },
+    {
+      "id": "reading-039",
+      "path": "chapters/039.md",
+      "type": "devotional",
+      "title": "Day 39 - Hindrances on the Way",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Detachment and Spiritual Poverty",
+      "day": 39
+    },
+    {
+      "id": "reading-040",
+      "path": "chapters/040.md",
+      "type": "devotional",
+      "title": "Day 40 - Freedom from Spiritual Possession",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Detachment and Spiritual Poverty",
+      "day": 40
+    },
+    {
+      "id": "section-05",
+      "path": "chapters/040a.md",
+      "type": "chapter",
+      "title": "The Soul's Power and Transformation",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "reading-041",
+      "path": "chapters/041.md",
+      "type": "devotional",
+      "title": "Day 41 - The Three Powers of the Soul",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Soul's Power and Transformation",
+      "day": 41
+    },
+    {
+      "id": "reading-042",
+      "path": "chapters/042.md",
+      "type": "devotional",
+      "title": "Day 42 - The Soul and Its Rank",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Soul's Power and Transformation",
+      "day": 42
+    },
+    {
+      "id": "reading-043",
+      "path": "chapters/043.md",
+      "type": "devotional",
+      "title": "Day 43 - An Image Worth Becoming",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Soul's Power and Transformation",
+      "day": 43
+    },
+    {
+      "id": "reading-044",
+      "path": "chapters/044.md",
+      "type": "devotional",
+      "title": "Day 44 - The Renewal of the Mind",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Soul's Power and Transformation",
+      "day": 44
+    },
+    {
+      "id": "reading-045",
+      "path": "chapters/045.md",
+      "type": "devotional",
+      "title": "Day 45 - Young Man, Arise",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Soul's Power and Transformation",
+      "day": 45
+    },
+    {
+      "id": "reading-046",
+      "path": "chapters/046.md",
+      "type": "devotional",
+      "title": "Day 46 - Raised from the Ground",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Soul's Power and Transformation",
+      "day": 46
+    },
+    {
+      "id": "reading-047",
+      "path": "chapters/047.md",
+      "type": "devotional",
+      "title": "Day 47 - A Soul Made Whole",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Soul's Power and Transformation",
+      "day": 47
+    },
+    {
+      "id": "reading-048",
+      "path": "chapters/048.md",
+      "type": "devotional",
+      "title": "Day 48 - Riddance and Release",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Soul's Power and Transformation",
+      "day": 48
+    },
+    {
+      "id": "reading-049",
+      "path": "chapters/049.md",
+      "type": "devotional",
+      "title": "Day 49 - Crossing Over",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Soul's Power and Transformation",
+      "day": 49
+    },
+    {
+      "id": "reading-050",
+      "path": "chapters/050.md",
+      "type": "devotional",
+      "title": "Day 50 - The Soul's Twofold Way",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Soul's Power and Transformation",
+      "day": 50
+    },
+    {
+      "id": "section-06",
+      "path": "chapters/050a.md",
+      "type": "chapter",
+      "title": "Love, Justice, and the Life of Christ",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "reading-051",
+      "path": "chapters/051.md",
+      "type": "devotional",
+      "title": "Day 51 - God Is Love",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Love, Justice, and the Life of Christ",
+      "day": 51
+    },
+    {
+      "id": "reading-052",
+      "path": "chapters/052.md",
+      "type": "devotional",
+      "title": "Day 52 - Knowledge and Love",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Love, Justice, and the Life of Christ",
+      "day": 52
+    },
+    {
+      "id": "reading-053",
+      "path": "chapters/053.md",
+      "type": "devotional",
+      "title": "Day 53 - Like Loves Like",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Love, Justice, and the Life of Christ",
+      "day": 53
+    },
+    {
+      "id": "reading-054",
+      "path": "chapters/054.md",
+      "type": "devotional",
+      "title": "Day 54 - The New Commandment",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Love, Justice, and the Life of Christ",
+      "day": 54
+    },
+    {
+      "id": "reading-055",
+      "path": "chapters/055.md",
+      "type": "devotional",
+      "title": "Day 55 - The Just Live in Eternity",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Love, Justice, and the Life of Christ",
+      "day": 55
+    },
+    {
+      "id": "reading-056",
+      "path": "chapters/056.md",
+      "type": "devotional",
+      "title": "Day 56 - Giving Each Their Due",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Love, Justice, and the Life of Christ",
+      "day": 56
+    },
+    {
+      "id": "reading-057",
+      "path": "chapters/057.md",
+      "type": "devotional",
+      "title": "Day 57 - The God Who Gives Himself",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Love, Justice, and the Life of Christ",
+      "day": 57
+    },
+    {
+      "id": "reading-058",
+      "path": "chapters/058.md",
+      "type": "devotional",
+      "title": "Day 58 - The Face of Christ",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Love, Justice, and the Life of Christ",
+      "day": 58
+    },
+    {
+      "id": "reading-059",
+      "path": "chapters/059.md",
+      "type": "devotional",
+      "title": "Day 59 - Christ at the Center",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Love, Justice, and the Life of Christ",
+      "day": 59
+    },
+    {
+      "id": "reading-060",
+      "path": "chapters/060.md",
+      "type": "devotional",
+      "title": "Day 60 - Becoming a Blessing",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Love, Justice, and the Life of Christ",
+      "day": 60
+    },
+    {
+      "id": "section-07",
+      "path": "chapters/060a.md",
+      "type": "chapter",
+      "title": "Prayer, Receptivity, and Inner Practice",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "reading-061",
+      "path": "chapters/061.md",
+      "type": "devotional",
+      "title": "Day 61 - Prayer Beyond Asking",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Prayer, Receptivity, and Inner Practice",
+      "day": 61
+    },
+    {
+      "id": "reading-062",
+      "path": "chapters/062.md",
+      "type": "devotional",
+      "title": "Day 62 - The Hunger for Righteousness",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Prayer, Receptivity, and Inner Practice",
+      "day": 62
+    },
+    {
+      "id": "reading-063",
+      "path": "chapters/063.md",
+      "type": "devotional",
+      "title": "Day 63 - The Foundation of Contemplation",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Prayer, Receptivity, and Inner Practice",
+      "day": 63
+    },
+    {
+      "id": "reading-064",
+      "path": "chapters/064.md",
+      "type": "devotional",
+      "title": "Day 64 - The Angel's Message",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Prayer, Receptivity, and Inner Practice",
+      "day": 64
+    },
+    {
+      "id": "reading-065",
+      "path": "chapters/065.md",
+      "type": "devotional",
+      "title": "Day 65 - Mary and the Divine Word",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Prayer, Receptivity, and Inner Practice",
+      "day": 65
+    },
+    {
+      "id": "reading-066",
+      "path": "chapters/066.md",
+      "type": "devotional",
+      "title": "Day 66 - The Feast of Joy",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Prayer, Receptivity, and Inner Practice",
+      "day": 66
+    },
+    {
+      "id": "reading-067",
+      "path": "chapters/067.md",
+      "type": "devotional",
+      "title": "Day 67 - Standing at the Gate",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Prayer, Receptivity, and Inner Practice",
+      "day": 67
+    },
+    {
+      "id": "reading-068",
+      "path": "chapters/068.md",
+      "type": "devotional",
+      "title": "Day 68 - Listening for What Is Spoken",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Prayer, Receptivity, and Inner Practice",
+      "day": 68
+    },
+    {
+      "id": "reading-069",
+      "path": "chapters/069.md",
+      "type": "devotional",
+      "title": "Day 69 - The Signs of the True Ground",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Prayer, Receptivity, and Inner Practice",
+      "day": 69
+    },
+    {
+      "id": "reading-070",
+      "path": "chapters/070.md",
+      "type": "devotional",
+      "title": "Day 70 - The Stillness That Bears Fruit",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Prayer, Receptivity, and Inner Practice",
+      "day": 70
+    },
+    {
+      "id": "section-08",
+      "path": "chapters/070a.md",
+      "type": "chapter",
+      "title": "Suffering, Surrender, and Consolation",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "reading-071",
+      "path": "chapters/071.md",
+      "type": "devotional",
+      "title": "Day 71 - The God of All Comfort",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Suffering, Surrender, and Consolation",
+      "day": 71
+    },
+    {
+      "id": "reading-072",
+      "path": "chapters/072.md",
+      "type": "devotional",
+      "title": "Day 72 - The Sorrow of What We Lose",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Suffering, Surrender, and Consolation",
+      "day": 72
+    },
+    {
+      "id": "reading-073",
+      "path": "chapters/073.md",
+      "type": "devotional",
+      "title": "Day 73 - The Goodness That Cannot Be Taken",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Suffering, Surrender, and Consolation",
+      "day": 73
+    },
+    {
+      "id": "reading-074",
+      "path": "chapters/074.md",
+      "type": "devotional",
+      "title": "Day 74 - Loving What Cannot Remain",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Suffering, Surrender, and Consolation",
+      "day": 74
+    },
+    {
+      "id": "reading-075",
+      "path": "chapters/075.md",
+      "type": "devotional",
+      "title": "Day 75 - The Comfort That Is Whole",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Suffering, Surrender, and Consolation",
+      "day": 75
+    },
+    {
+      "id": "reading-076",
+      "path": "chapters/076.md",
+      "type": "devotional",
+      "title": "Day 76 - Mercy in the Midst of Need",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Suffering, Surrender, and Consolation",
+      "day": 76
+    },
+    {
+      "id": "reading-077",
+      "path": "chapters/077.md",
+      "type": "devotional",
+      "title": "Day 77 - The Nobility of Suffering",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Suffering, Surrender, and Consolation",
+      "day": 77
+    },
+    {
+      "id": "reading-078",
+      "path": "chapters/078.md",
+      "type": "devotional",
+      "title": "Day 78 - Suffering Without Bitterness",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Suffering, Surrender, and Consolation",
+      "day": 78
+    },
+    {
+      "id": "reading-079",
+      "path": "chapters/079.md",
+      "type": "devotional",
+      "title": "Day 79 - Accepting What Comes",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Suffering, Surrender, and Consolation",
+      "day": 79
+    },
+    {
+      "id": "reading-080",
+      "path": "chapters/080.md",
+      "type": "devotional",
+      "title": "Day 80 - The Consolation We Become",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Suffering, Surrender, and Consolation",
+      "day": 80
+    },
+    {
+      "id": "section-09",
+      "path": "chapters/080a.md",
+      "type": "chapter",
+      "title": "Emanation, Return, and Union",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "reading-081",
+      "path": "chapters/081.md",
+      "type": "devotional",
+      "title": "Day 81 - From the One, All Things Flow",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Emanation, Return, and Union",
+      "day": 81
+    },
+    {
+      "id": "reading-082",
+      "path": "chapters/082.md",
+      "type": "devotional",
+      "title": "Day 82 - The Eternal Pattern of Creation",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Emanation, Return, and Union",
+      "day": 82
+    },
+    {
+      "id": "reading-083",
+      "path": "chapters/083.md",
+      "type": "devotional",
+      "title": "Day 83 - The Circle and Its Center",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Emanation, Return, and Union",
+      "day": 83
+    },
+    {
+      "id": "reading-084",
+      "path": "chapters/084.md",
+      "type": "devotional",
+      "title": "Day 84 - The Return to the Source",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Emanation, Return, and Union",
+      "day": 84
+    },
+    {
+      "id": "reading-085",
+      "path": "chapters/085.md",
+      "type": "devotional",
+      "title": "Day 85 - The Breakthrough into God",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Emanation, Return, and Union",
+      "day": 85
+    },
+    {
+      "id": "reading-086",
+      "path": "chapters/086.md",
+      "type": "devotional",
+      "title": "Day 86 - The Union That Cannot Be Broken",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Emanation, Return, and Union",
+      "day": 86
+    },
+    {
+      "id": "reading-087",
+      "path": "chapters/087.md",
+      "type": "devotional",
+      "title": "Day 87 - Loving with God's Own Love",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Emanation, Return, and Union",
+      "day": 87
+    },
+    {
+      "id": "reading-088",
+      "path": "chapters/088.md",
+      "type": "devotional",
+      "title": "Day 88 - The Joy of Divine Unity",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Emanation, Return, and Union",
+      "day": 88
+    },
+    {
+      "id": "reading-089",
+      "path": "chapters/089.md",
+      "type": "devotional",
+      "title": "Day 89 - Lost in God, Found in God",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Emanation, Return, and Union",
+      "day": 89
+    },
+    {
+      "id": "reading-090",
+      "path": "chapters/090.md",
+      "type": "devotional",
+      "title": "Day 90 - All Things Returning to One",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Emanation, Return, and Union",
+      "day": 90
+    },
+    {
+      "id": "section-10",
+      "path": "chapters/090a.md",
+      "type": "chapter",
+      "title": "Living from the Ground",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "reading-091",
+      "path": "chapters/091.md",
+      "type": "devotional",
+      "title": "Day 91 - God in the Ordinary",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Living from the Ground",
+      "day": 91
+    },
+    {
+      "id": "reading-092",
+      "path": "chapters/092.md",
+      "type": "devotional",
+      "title": "Day 92 - The Freedom of Acting Without Why",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Living from the Ground",
+      "day": 92
+    },
+    {
+      "id": "reading-093",
+      "path": "chapters/093.md",
+      "type": "devotional",
+      "title": "Day 93 - When Contemplation Becomes Compassion",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Living from the Ground",
+      "day": 93
+    },
+    {
+      "id": "reading-094",
+      "path": "chapters/094.md",
+      "type": "devotional",
+      "title": "Day 94 - The Courage to Do the Next Thing",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Living from the Ground",
+      "day": 94
+    },
+    {
+      "id": "reading-095",
+      "path": "chapters/095.md",
+      "type": "devotional",
+      "title": "Day 95 - The Stillness That Remains",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Living from the Ground",
+      "day": 95
+    },
+    {
+      "id": "reading-096",
+      "path": "chapters/096.md",
+      "type": "devotional",
+      "title": "Day 96 - The Humility That Makes Room for God",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Living from the Ground",
+      "day": 96
+    },
+    {
+      "id": "reading-097",
+      "path": "chapters/097.md",
+      "type": "devotional",
+      "title": "Day 97 - Living in the Eternal Now",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Living from the Ground",
+      "day": 97
+    },
+    {
+      "id": "reading-098",
+      "path": "chapters/098.md",
+      "type": "devotional",
+      "title": "Day 98 - Loving All in the One",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Living from the Ground",
+      "day": 98
+    },
+    {
+      "id": "reading-099",
+      "path": "chapters/099.md",
+      "type": "devotional",
+      "title": "Day 99 - The Divine Life Bearing Fruit",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Living from the Ground",
+      "day": 99
+    },
+    {
+      "id": "reading-100",
+      "path": "chapters/100.md",
+      "type": "devotional",
+      "title": "Day 100 - The Ground from Which All Life Flows",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Living from the Ground",
+      "day": 100
+    },
+    {
+      "id": "epilogue",
+      "path": "epilogue.md",
+      "type": "epilogue",
+      "title": "Epilogue",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": false
+    }
+  ],
+  "excluded": [
+    {
+      "path": "README.md",
+      "reason": "Repository introduction, not manuscript content."
+    },
+    {
+      "path": "back-cover.md",
+      "reason": "Cover copy, not a manuscript input."
+    }
+  ]
+}
